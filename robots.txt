@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://infotsv.github.io/infotsv-website/sitemap.xml
